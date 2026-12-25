@@ -1,0 +1,21 @@
+* {box-sizing:border-box}
+body {background:#fffcf7; color:#202325; font:16px/1.95 system-ui,"Hiragino Sans",sans-serif; margin:auto; width:min(720px,89vw); padding-bottom:40px; line-break:strict}
+a {color:#165463; text-underline-offset:4px}
+a:hover {color:#ab4318}
+header,footer,nav,.mark {display:flex;align-items:center;flex-wrap:wrap;gap:.5em 1.5em}
+header,footer {font-size:13px;justify-content:space-between;color:#5a5751;padding:21px 0}
+header,section {border-bottom:1px solid #dfdbd2}
+.mark {text-decoration:none;font-size:23px;letter-spacing:-.7px;font-weight:820;color:#242424;gap:10px}
+i {width:5px;height:25px;background:#df692d;border-radius:4px;margin:0 9px;box-shadow:-8px 0 0 -1px #c84c20,8px 0 0 -1px #f69c58}
+h1 {font-size:clamp(24px,5vw,38px);line-height:1.45;margin:1.65em 0 .65em;letter-spacing:-.045em}
+.index h1 {font-size:clamp(31px,6vw,51px);margin-top:1.25em}
+.intro {font-size:clamp(16px,2vw,19px);margin-bottom:2em}
+h2 {font-size:20px;line-height:1.55;margin:0 0 .6em}
+p {margin:.6em 0 0}
+section {padding:25px 0}
+section:first-of-type {border-top:2px solid #333}
+.index section {padding-left:3em;position:relative;counter-increment:step}
+.index h2::before {content:counter(step,decimal-leading-zero);position:absolute;left:0;color:#af4216;font-weight:600;font-variant-numeric:tabular-nums}
+.note {font-size:14px;margin:2em 0;color:#534f48}
+footer {margin-top:1em}
+nav a[aria-current] {font-weight:700;color:#262829}
